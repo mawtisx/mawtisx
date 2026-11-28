@@ -13,7 +13,7 @@
  
     
     
-⠀⠀  ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀⠀ㅤ![image alt](https://i.pinimg.com/originals/a2/4d/b6/a24db6917323543bcf193102cff3496f.gif)
+⠀⠀  ⠀ ⠀⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀⠀ㅤ![image alt](https://i.pinimg.com/originals/09/6c/e6/096ce6773d3cd152bf89579fef0f1e31.gif)
 
  ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀⠀ ⠀⠀ ⠀ ⠀
  ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀  ⠀⠀ ⠀[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=D47B7B&width=435&lines=Dragneel)](https://git.io/typing-svg)
